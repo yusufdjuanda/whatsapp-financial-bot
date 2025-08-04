@@ -1,0 +1,29 @@
+{
+  "name": "whatsapp-financial-bot",
+  "version": "1.0.0",
+  "description": "Personal finance tracker that logs expenses from WhatsApp to Google Sheets",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "finance",
+    "bot",
+    "google-sheets"
+  ],
+  "author": "Yusuf",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "googleapis": "^150.0.1",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.31.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
